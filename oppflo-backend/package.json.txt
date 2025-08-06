@@ -1,0 +1,16 @@
+{
+  "name": "oppflo-backend",
+  "version": "1.0.0",
+  "description": "Backend API for OppFlo Chrome Extension",
+  "main": "api/oppflo.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
